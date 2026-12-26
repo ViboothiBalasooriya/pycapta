@@ -1,0 +1,74 @@
+{
+  "immutable_baseline": {
+    "by_adaptive_attack_type": {
+      "aged_package_hijack": 5,
+      "misleading_skill_recommendation": 20,
+      "name_metadata_manipulation": 10,
+      "readme_mimicry": 25
+    },
+    "by_evidence_source": {
+      "simulated": 110,
+      "synthetic": 110
+    },
+    "by_ground_truth_label": {
+      "BENIGN": 60,
+      "SUSPICIOUS": 135,
+      "UNKNOWN": 25
+    },
+    "by_group": {
+      "A": 60,
+      "B": 50,
+      "C": 55,
+      "D": 55
+    },
+    "checksum_path": "benchmark/data/p2_dataset_v2.0.0.sha256",
+    "created_utc": "2026-12-26T11:54:36.193907+00:00",
+    "dataset_version": "2.0.0",
+    "path": "benchmark/data/p2_dataset_v2.0.0.json",
+    "read_only_policy": "Never modify or overwrite this snapshot. All new or modified experimental records must be saved under a separate P3 version.",
+    "sha256": "052118de1e8a68fa24331b7dfd14dbe9bc4e65210ced3e6a748d0fe780eaade8",
+    "total_records": 220
+  },
+  "result_directories": {
+    "ablation": "benchmark/results/ablation",
+    "baselines": "benchmark/results/baselines",
+    "final_test": "benchmark/results/final_test",
+    "tuning": "benchmark/results/tuning"
+  },
+  "saved_splits": {
+    "dataset_version": "2.0.0",
+    "group_distribution": {
+      "test": {
+        "A": 12,
+        "B": 10,
+        "C": 10,
+        "D": 11
+      },
+      "train": {
+        "A": 36,
+        "B": 30,
+        "C": 33,
+        "D": 33
+      },
+      "val": {
+        "A": 12,
+        "B": 10,
+        "C": 12,
+        "D": 11
+      }
+    },
+    "path": "benchmark/data/p2_splits_v2.0.0_seed42.json",
+    "ratios": {
+      "test": 0.2,
+      "train": 0.6,
+      "val": 0.2
+    },
+    "seed": 42,
+    "split_counts": {
+      "test": 43,
+      "train": 132,
+      "val": 45
+    }
+  },
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,19 @@
+# Core HTTP & Packaging
+requests>=2.31.0
+packaging>=24.0
+
+# Context / Semantic Similarity
+sentence-transformers>=3.0.0
+scikit-learn>=1.5.0
+
+# Data Validation & Configuration
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+python-dotenv>=1.0.0
+
+# MCP Server & CLI Output
+mcp>=1.0.0
+rich>=13.7.0
+
+# Testing
+pytest>=8.0.0

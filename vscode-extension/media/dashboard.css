@@ -1,0 +1,341 @@
+:root {
+  color-scheme: light dark;
+  --pycapta-allow: #2ea043;
+  --pycapta-review: #d29922;
+  --pycapta-block: #f85149;
+  --pycapta-accent: #e5534b;
+  --pycapta-surface: var(--vscode-sideBar-background, #161b22);
+  --pycapta-border: var(--vscode-panel-border, #30363d);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px 24px 32px;
+  font-family: var(--vscode-font-family);
+  font-size: var(--vscode-font-size);
+  color: var(--vscode-foreground);
+  background-color: var(--vscode-editor-background);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--pycapta-border);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.shield-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(229, 83, 75, 0.14);
+  border: 1px solid rgba(229, 83, 75, 0.4);
+  color: var(--pycapta-accent);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin: 2px 0 0;
+  color: var(--vscode-descriptionForeground);
+  font-size: 0.88rem;
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.badge-neutral {
+  background: var(--vscode-badge-background);
+  color: var(--vscode-badge-foreground);
+}
+
+.badge-allow {
+  background: rgba(46, 160, 67, 0.2);
+  color: var(--pycapta-allow);
+  border: 1px solid rgba(46, 160, 67, 0.45);
+}
+
+.badge-review {
+  background: rgba(210, 153, 34, 0.2);
+  color: var(--pycapta-review);
+  border: 1px solid rgba(210, 153, 34, 0.45);
+}
+
+.badge-block {
+  background: rgba(248, 81, 73, 0.2);
+  color: var(--pycapta-block);
+  border: 1px solid rgba(248, 81, 73, 0.45);
+}
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.stat-card {
+  background: var(--pycapta-surface);
+  border: 1px solid var(--pycapta-border);
+  border-radius: 6px;
+  padding: 12px 14px;
+}
+
+.stat-label {
+  font-size: 0.78rem;
+  color: var(--vscode-descriptionForeground);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.stat-value {
+  margin-top: 6px;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.main-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--pycapta-surface);
+  border: 1px solid var(--pycapta-border);
+  border-radius: 6px;
+  padding: 16px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.muted {
+  color: var(--vscode-descriptionForeground);
+  line-height: 1.45;
+  margin: 0;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  font-size: 0.84rem;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 7px 9px;
+  background: var(--vscode-input-background);
+  color: var(--vscode-input-foreground);
+  border: 1px solid var(--vscode-input-border, var(--pycapta-border));
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background: var(--vscode-button-background);
+  color: var(--vscode-button-foreground);
+  font-weight: 500;
+  font-size: 0.86rem;
+}
+
+button:hover {
+  background: var(--vscode-button-hoverBackground);
+}
+
+button.secondary {
+  background: var(--vscode-button-secondaryBackground, transparent);
+  color: var(--vscode-button-secondaryForeground, var(--vscode-foreground));
+  border: 1px solid var(--pycapta-border);
+}
+
+.kv {
+  margin: 6px 0;
+  font-size: 0.9rem;
+  word-break: break-word;
+}
+
+.kv strong {
+  display: inline-block;
+  min-width: 135px;
+}
+
+.progress-row {
+  margin-bottom: 12px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+}
+
+.progress-track {
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(128, 128, 128, 0.22);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.fill-allow { background: var(--pycapta-allow); }
+.fill-review { background: var(--pycapta-review); }
+.fill-block { background: var(--pycapta-block); }
+
+.scan-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.scan-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--pycapta-border);
+}
+
+.scan-item:last-child {
+  border-bottom: none;
+}
+
+.error-text {
+  color: var(--pycapta-block);
+  font-size: 0.9rem;
+  margin: 6px 0 0;
+}
+
+.details-box {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--pycapta-border);
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.toolbar input,
+.toolbar select {
+  width: auto;
+  min-width: 180px;
+  padding: 6px 8px;
+  background: var(--vscode-input-background);
+  color: var(--vscode-input-foreground);
+  border: 1px solid var(--vscode-input-border, var(--pycapta-border));
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.mini-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 10px 0 14px;
+}
+
+.mini-stat {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid var(--pycapta-border);
+  font-size: 0.82rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--pycapta-border);
+  vertical-align: top;
+}
+
+th {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--vscode-descriptionForeground);
+}
+

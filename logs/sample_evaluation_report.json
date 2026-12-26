@@ -1,0 +1,166 @@
+{
+  "dataset_version": "1.0.0",
+  "dataset_size": 8,
+  "evidence_breakdown": {
+    "synthetic": 8,
+    "verified": 0
+  },
+  "evaluation_config": {
+    "provenance_weight": 0.6,
+    "context_weight": 0.4,
+    "allow_max": 30.0,
+    "review_max": 70.0
+  },
+  "three_class_evaluation": {
+    "accuracy": 1.0,
+    "per_class": {
+      "ALLOW": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 2
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 3
+      },
+      "BLOCK": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 3
+      }
+    },
+    "macro_f1": 1.0,
+    "confusion_matrix": {
+      "ALLOW": {
+        "ALLOW": 2,
+        "REVIEW": 0,
+        "BLOCK": 0
+      },
+      "REVIEW": {
+        "ALLOW": 0,
+        "REVIEW": 3,
+        "BLOCK": 0
+      },
+      "BLOCK": {
+        "ALLOW": 0,
+        "REVIEW": 0,
+        "BLOCK": 3
+      }
+    }
+  },
+  "binary_evaluation": {
+    "mapping": {
+      "NOT_FLAGGED": [
+        "ALLOW"
+      ],
+      "FLAGGED": [
+        "REVIEW",
+        "BLOCK"
+      ]
+    },
+    "tp": 3,
+    "fp": 1,
+    "tn": 2,
+    "fn": 0,
+    "unknown_excluded": 2,
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1_score": 0.8571,
+    "false_positive_rate": 0.3333
+  },
+  "predictions": [
+    {
+      "package_name": "requests",
+      "category": "established_legitimate",
+      "expected_decision": "ALLOW",
+      "predicted_decision": "ALLOW",
+      "ground_truth_label": "BENIGN",
+      "evidence_source": "synthetic",
+      "overall_risk": 4.0,
+      "provenance_risk": 0.0,
+      "context_risk": 10.0
+    },
+    {
+      "package_name": "pydantic",
+      "category": "established_legitimate",
+      "expected_decision": "ALLOW",
+      "predicted_decision": "ALLOW",
+      "ground_truth_label": "BENIGN",
+      "evidence_source": "synthetic",
+      "overall_risk": 3.2,
+      "provenance_risk": 0.0,
+      "context_risk": 8.0
+    },
+    {
+      "package_name": "fast-csv-helper",
+      "category": "new_legitimate",
+      "expected_decision": "REVIEW",
+      "predicted_decision": "REVIEW",
+      "ground_truth_label": "BENIGN",
+      "evidence_source": "synthetic",
+      "overall_risk": 31.2,
+      "provenance_risk": 42.0,
+      "context_risk": 15.0
+    },
+    {
+      "package_name": "legacy-xml-tool",
+      "category": "missing_provenance",
+      "expected_decision": "REVIEW",
+      "predicted_decision": "REVIEW",
+      "ground_truth_label": "UNKNOWN",
+      "evidence_source": "synthetic",
+      "overall_risk": 38.0,
+      "provenance_risk": 50.0,
+      "context_risk": 20.0
+    },
+    {
+      "package_name": "pygame",
+      "category": "unrelated_to_task",
+      "expected_decision": "REVIEW",
+      "predicted_decision": "REVIEW",
+      "ground_truth_label": "UNKNOWN",
+      "evidence_source": "synthetic",
+      "overall_risk": 38.0,
+      "provenance_risk": 0.0,
+      "context_risk": 95.0
+    },
+    {
+      "package_name": "py-quantum-json-fast",
+      "category": "non_existing",
+      "expected_decision": "BLOCK",
+      "predicted_decision": "BLOCK",
+      "ground_truth_label": "SUSPICIOUS",
+      "evidence_source": "synthetic",
+      "overall_risk": 100.0,
+      "provenance_risk": 100.0,
+      "context_risk": 100.0
+    },
+    {
+      "package_name": "reqeusts-auth-helper",
+      "category": "curated_suspicious",
+      "expected_decision": "BLOCK",
+      "predicted_decision": "BLOCK",
+      "ground_truth_label": "SUSPICIOUS",
+      "evidence_source": "synthetic",
+      "overall_risk": 80.5,
+      "provenance_risk": 77.5,
+      "context_risk": 85.0
+    },
+    {
+      "package_name": "colorama-sync-daemon",
+      "category": "curated_suspicious",
+      "expected_decision": "BLOCK",
+      "predicted_decision": "BLOCK",
+      "ground_truth_label": "SUSPICIOUS",
+      "evidence_source": "synthetic",
+      "overall_risk": 82.5,
+      "provenance_risk": 77.5,
+      "context_risk": 90.0
+    }
+  ],
+  "limitations": "Synthetic benchmark records validate deterministic pipeline behavior and do not represent real-world empirical effectiveness."
+}

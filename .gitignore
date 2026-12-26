@@ -1,0 +1,13 @@
+venv/
+.pycapta-venv/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.env
+node_modules/
+vscode-extension/node_modules/
+vscode-extension/out/
+vscode-extension/.vscode-test/
+*.vsix
+logs/*.jsonl

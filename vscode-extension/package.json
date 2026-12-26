@@ -1,0 +1,139 @@
+{
+  "name": "pycapta-security-guard",
+  "displayName": "PyCAPTA Security Guard",
+  "description": "Context- and provenance-aware Python package security assessment for developers and AI coding agents.",
+  "version": "0.1.0",
+  "publisher": "pycapta",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onView:pycapta.securityView",
+    "onCommand:pycapta.openDashboard",
+    "onCommand:pycapta.scanPackage",
+    "onCommand:pycapta.scanWorkspace",
+    "onCommand:pycapta.installPackage",
+    "onCommand:pycapta.checkBackend",
+    "onCommand:pycapta.checkMcpConnection",
+    "onCommand:pycapta.showMcpTools"
+  ],
+  "main": "./out/src/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "pycapta-security-guard",
+          "title": "PyCAPTA Security Guard",
+          "icon": "media/shield.svg"
+        }
+      ]
+    },
+    "views": {
+      "pycapta-security-guard": [
+        {
+          "id": "pycapta.securityView",
+          "name": "PyCAPTA Security"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "pycapta.openDashboard",
+        "title": "PyCAPTA: Open Security Dashboard"
+      },
+      {
+        "command": "pycapta.scanPackage",
+        "title": "PyCAPTA: Scan Python Package"
+      },
+      {
+        "command": "pycapta.scanWorkspace",
+        "title": "PyCAPTA: Scan Workspace Dependencies"
+      },
+      {
+        "command": "pycapta.installPackage",
+        "title": "PyCAPTA: Controlled Install Package"
+      },
+      {
+        "command": "pycapta.checkBackend",
+        "title": "PyCAPTA: Check Backend Connection"
+      },
+      {
+        "command": "pycapta.checkMcpConnection",
+        "title": "PyCAPTA: Check MCP Connection"
+      },
+      {
+        "command": "pycapta.showMcpTools",
+        "title": "PyCAPTA: Show MCP Tools"
+      }
+    ],
+    "configuration": {
+      "title": "PyCAPTA Security Guard",
+      "properties": {
+        "pycapta.pythonPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to the Python interpreter used to run the PyCAPTA backend."
+        },
+        "pycapta.backendPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to the PyCAPTA backend repository root."
+        },
+        "pycapta.controlledVenvPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to the dedicated virtual environment used for PyCAPTA-controlled package installations."
+        },
+        "pycapta.autoScan": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically scan Python packages when detected."
+        },
+        "pycapta.scanTimeoutSeconds": {
+          "type": "number",
+          "default": 90,
+          "description": "Timeout in seconds for PyCAPTA package assessments."
+        },
+        "pycapta.maxConcurrentAssessments": {
+          "type": "number",
+          "default": 10,
+          "description": "Maximum number of dependencies assessed per batch."
+        },
+        "pycapta.historyRetentionLimit": {
+          "type": "number",
+          "default": 500,
+          "description": "Maximum number of persistent security history records retained."
+        },
+        "pycapta.blockHighRiskPackages": {
+          "type": "boolean",
+          "default": true,
+          "description": "Block installation of high-risk packages when enforcement is enabled."
+        },
+        "pycapta.requireHumanApproval": {
+          "type": "boolean",
+          "default": true,
+          "description": "Require explicit human approval for REVIEW decisions."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test": "npm run compile && mocha \"out/test/**/*.test.js\""
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.8",
+    "@types/node": "^22.0.0",
+    "@types/vscode": "^1.90.0",
+    "@vscode/vsce": "^4.1.1",
+    "mocha": "^10.7.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "smol-toml": "^1.9.1"
+  }
+}

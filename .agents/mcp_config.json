@@ -1,0 +1,14 @@
+
+{
+  "mcpServers": {
+    "pycapta": {
+      "command": "C:\\Users\\Viboothi\\Downloads\\pycapta\\venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "mcp_server.server"
+      ],
+      "cwd": "C:\\Users\\Viboothi\\Downloads\\pycapta",
+      "timeoutSeconds": 180
+    }
+  }
+}

@@ -1,0 +1,17 @@
+PyCAPTA Benchmark Evaluation Summary (Dataset v1.0.0)
+============================================================
+Total records : 8
+Sources       : synthetic=8, verified=0
+
+Three-Class Evaluation (ALLOW / REVIEW / BLOCK)
+  Accuracy : 1.0
+  Macro F1 : 1.0
+
+Binary Security Evaluation (ALLOW=NOT_FLAGGED, REVIEW/BLOCK=FLAGGED)
+  Precision           : 0.75
+  Recall              : 1.0
+  F1-score            : 0.8571
+  False Positive Rate : 0.3333
+  UNKNOWN excluded    : 2
+
+Note: Synthetic benchmark records validate deterministic pipeline behavior and do not represent real-world empirical effectiveness.

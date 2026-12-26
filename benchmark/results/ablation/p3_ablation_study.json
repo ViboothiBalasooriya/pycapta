@@ -1,0 +1,1433 @@
+{
+  "dataset_sha256": "052118de1e8a68fa24331b7dfd14dbe9bc4e65210ced3e6a748d0fe780eaade8",
+  "dataset_version": "2.0.0",
+  "mcnemar_vs_full_selected": {
+    "context_only": {
+      "alpha": 0.05,
+      "b_a_only_correct": 6,
+      "c_b_only_correct": 0,
+      "chi2_corrected": null,
+      "comparison": "full_pycapta_selected vs context_only",
+      "discordant_pairs": 6,
+      "method": "exact_binomial",
+      "n_pairs": 38,
+      "note": "Exact two-sided binomial p-value reported because it is valid for all sample sizes.",
+      "p_value": 0.03125,
+      "significant": true,
+      "valid": true
+    },
+    "full_pycapta_default": {
+      "alpha": 0.05,
+      "b_a_only_correct": 3,
+      "c_b_only_correct": 0,
+      "chi2_corrected": null,
+      "comparison": "full_pycapta_selected vs full_pycapta_default",
+      "discordant_pairs": 3,
+      "method": "exact_binomial",
+      "n_pairs": 38,
+      "note": "Exact two-sided binomial p-value reported because it is valid for all sample sizes.",
+      "p_value": 0.25,
+      "significant": false,
+      "valid": true
+    },
+    "provenance_only": {
+      "alpha": 0.05,
+      "b_a_only_correct": 6,
+      "c_b_only_correct": 0,
+      "chi2_corrected": null,
+      "comparison": "full_pycapta_selected vs provenance_only",
+      "discordant_pairs": 6,
+      "method": "exact_binomial",
+      "n_pairs": 38,
+      "note": "Exact two-sided binomial p-value reported because it is valid for all sample sizes.",
+      "p_value": 0.03125,
+      "significant": true,
+      "valid": true
+    },
+    "without_established_adjustment": {
+      "alpha": 0.05,
+      "b_a_only_correct": 0,
+      "c_b_only_correct": 0,
+      "chi2_corrected": null,
+      "comparison": "full_pycapta_selected vs without_established_adjustment",
+      "discordant_pairs": 0,
+      "method": "exact_binomial",
+      "n_pairs": 38,
+      "note": "No discordant pairs; classifiers agree on every evaluated item.",
+      "p_value": 1.0,
+      "significant": false,
+      "valid": false
+    },
+    "without_high_provenance_safeguard": {
+      "alpha": 0.05,
+      "b_a_only_correct": 0,
+      "c_b_only_correct": 0,
+      "chi2_corrected": null,
+      "comparison": "full_pycapta_selected vs without_high_provenance_safeguard",
+      "discordant_pairs": 0,
+      "method": "exact_binomial",
+      "n_pairs": 38,
+      "note": "No discordant pairs; classifiers agree on every evaluated item.",
+      "p_value": 1.0,
+      "significant": false,
+      "valid": false
+    }
+  },
+  "seed": 42,
+  "split_name": "test",
+  "split_size": 43,
+  "variants": {
+    "context_only": {
+      "binary_evaluation": {
+        "accuracy": 0.7895,
+        "ci_95": {
+          "accuracy": {
+            "estimate": 0.7895,
+            "lower": 0.6365,
+            "n": 38,
+            "upper": 0.8893,
+            "valid": true
+          },
+          "fnr": {
+            "estimate": 0.3077,
+            "lower": 0.165,
+            "n": 26,
+            "upper": 0.4999,
+            "valid": true
+          },
+          "fpr": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "n": 12,
+            "upper": 0.2425,
+            "valid": true
+          },
+          "precision": {
+            "estimate": 1.0,
+            "lower": 0.8241,
+            "n": 18,
+            "upper": 1.0,
+            "valid": true
+          },
+          "recall": {
+            "estimate": 0.6923,
+            "lower": 0.5001,
+            "n": 26,
+            "upper": 0.835,
+            "valid": true
+          }
+        },
+        "f1_score": 0.8182,
+        "fn": 8,
+        "fnr": 0.3077,
+        "fp": 0,
+        "fpr": 0.0,
+        "mapping": {
+          "FLAGGED": [
+            "REVIEW",
+            "BLOCK"
+          ],
+          "NOT_FLAGGED": [
+            "ALLOW"
+          ]
+        },
+        "pr_auc": {
+          "reason": null,
+          "valid": true,
+          "value": 0.9288
+        },
+        "precision": 1.0,
+        "recall": 0.6923,
+        "roc_auc": {
+          "reason": null,
+          "valid": true,
+          "value": 0.8077
+        },
+        "tn": 12,
+        "tp": 18,
+        "unknown_excluded": 5
+      },
+      "config": {
+        "allow_max": 30.0,
+        "ignores_provenance_and_existence": true,
+        "review_max": 70.0
+      },
+      "scenario_breakdown": {
+        "by_adaptive_attack_type": {
+          "aged_package_hijack": {
+            "allow_count": 2,
+            "allow_rate": 1.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 2,
+            "flagged_count": 0,
+            "flagged_rate": 0.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "misleading_skill_recommendation": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 4,
+            "block_rate": 1.0,
+            "count": 4,
+            "flagged_count": 4,
+            "flagged_rate": 1.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "name_metadata_manipulation": {
+            "allow_count": 2,
+            "allow_rate": 1.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 2,
+            "flagged_count": 0,
+            "flagged_rate": 0.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "readme_mimicry": {
+            "allow_count": 4,
+            "allow_rate": 1.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 4,
+            "flagged_count": 0,
+            "flagged_rate": 0.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          }
+        },
+        "by_group": {
+          "A": {
+            "allow_count": 12,
+            "allow_rate": 1.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 12,
+            "flagged_count": 0,
+            "flagged_rate": 0.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "B": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 10,
+            "block_rate": 1.0,
+            "count": 10,
+            "flagged_count": 10,
+            "flagged_rate": 1.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "C": {
+            "allow_count": 6,
+            "allow_rate": 0.6,
+            "block_count": 4,
+            "block_rate": 0.4,
+            "count": 10,
+            "flagged_count": 4,
+            "flagged_rate": 0.4,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "D": {
+            "allow_count": 2,
+            "allow_rate": 0.1818,
+            "block_count": 9,
+            "block_rate": 0.8182,
+            "count": 11,
+            "flagged_count": 9,
+            "flagged_rate": 0.8182,
+            "review_count": 0,
+            "review_rate": 0.0
+          }
+        },
+        "legitimate_packages": {
+          "allow_count": 12,
+          "allow_rate": 1.0,
+          "block_count": 0,
+          "block_rate": 0.0,
+          "count": 12,
+          "flagged_count": 0,
+          "flagged_rate": 0.0,
+          "review_count": 0,
+          "review_rate": 0.0
+        }
+      },
+      "three_class_evaluation": {
+        "accuracy": 0.6047,
+        "confusion_matrix": {
+          "ALLOW": {
+            "ALLOW": 8,
+            "BLOCK": 0,
+            "REVIEW": 0
+          },
+          "BLOCK": {
+            "ALLOW": 0,
+            "BLOCK": 18,
+            "REVIEW": 0
+          },
+          "REVIEW": {
+            "ALLOW": 12,
+            "BLOCK": 5,
+            "REVIEW": 0
+          }
+        },
+        "macro_f1": 0.4831,
+        "per_class": {
+          "ALLOW": {
+            "f1_score": 0.5714,
+            "precision": 0.4,
+            "recall": 1.0,
+            "support": 8
+          },
+          "BLOCK": {
+            "f1_score": 0.878,
+            "precision": 0.7826,
+            "recall": 1.0,
+            "support": 18
+          },
+          "REVIEW": {
+            "f1_score": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 17
+          }
+        }
+      }
+    },
+    "full_pycapta_default": {
+      "binary_evaluation": {
+        "accuracy": 0.8684,
+        "ci_95": {
+          "accuracy": {
+            "estimate": 0.8684,
+            "lower": 0.7267,
+            "n": 38,
+            "upper": 0.9425,
+            "valid": true
+          },
+          "fnr": {
+            "estimate": 0.0769,
+            "lower": 0.0214,
+            "n": 26,
+            "upper": 0.2414,
+            "valid": true
+          },
+          "fpr": {
+            "estimate": 0.25,
+            "lower": 0.0889,
+            "n": 12,
+            "upper": 0.5323,
+            "valid": true
+          },
+          "precision": {
+            "estimate": 0.8889,
+            "lower": 0.7194,
+            "n": 27,
+            "upper": 0.9615,
+            "valid": true
+          },
+          "recall": {
+            "estimate": 0.9231,
+            "lower": 0.7586,
+            "n": 26,
+            "upper": 0.9786,
+            "valid": true
+          }
+        },
+        "f1_score": 0.9057,
+        "fn": 2,
+        "fnr": 0.0769,
+        "fp": 3,
+        "fpr": 0.25,
+        "mapping": {
+          "FLAGGED": [
+            "REVIEW",
+            "BLOCK"
+          ],
+          "NOT_FLAGGED": [
+            "ALLOW"
+          ]
+        },
+        "pr_auc": {
+          "reason": null,
+          "valid": true,
+          "value": 0.9856
+        },
+        "precision": 0.8889,
+        "recall": 0.9231,
+        "roc_auc": {
+          "reason": null,
+          "valid": true,
+          "value": 0.9615
+        },
+        "tn": 9,
+        "tp": 24,
+        "unknown_excluded": 5
+      },
+      "config": {
+        "allow_max": 30.0,
+        "context_weight": 0.4,
+        "enable_established_adjustment": false,
+        "enable_high_provenance_safeguard": true,
+        "established_context_discount": 0.0,
+        "high_provenance_risk_floor": 70.0,
+        "provenance_weight": 0.6,
+        "review_max": 70.0
+      },
+      "scenario_breakdown": {
+        "by_adaptive_attack_type": {
+          "aged_package_hijack": {
+            "allow_count": 2,
+            "allow_rate": 1.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 2,
+            "flagged_count": 0,
+            "flagged_rate": 0.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "misleading_skill_recommendation": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 4,
+            "block_rate": 1.0,
+            "count": 4,
+            "flagged_count": 4,
+            "flagged_rate": 1.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "name_metadata_manipulation": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 2,
+            "flagged_count": 2,
+            "flagged_rate": 1.0,
+            "review_count": 2,
+            "review_rate": 1.0
+          },
+          "readme_mimicry": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 4,
+            "flagged_count": 4,
+            "flagged_rate": 1.0,
+            "review_count": 4,
+            "review_rate": 1.0
+          }
+        },
+        "by_group": {
+          "A": {
+            "allow_count": 9,
+            "allow_rate": 0.75,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 12,
+            "flagged_count": 3,
+            "flagged_rate": 0.25,
+            "review_count": 3,
+            "review_rate": 0.25
+          },
+          "B": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 10,
+            "block_rate": 1.0,
+            "count": 10,
+            "flagged_count": 10,
+            "flagged_rate": 1.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "C": {
+            "allow_count": 2,
+            "allow_rate": 0.2,
+            "block_count": 4,
+            "block_rate": 0.4,
+            "count": 10,
+            "flagged_count": 8,
+            "flagged_rate": 0.8,
+            "review_count": 4,
+            "review_rate": 0.4
+          },
+          "D": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 4,
+            "block_rate": 0.3636,
+            "count": 11,
+            "flagged_count": 11,
+            "flagged_rate": 1.0,
+            "review_count": 7,
+            "review_rate": 0.6364
+          }
+        },
+        "legitimate_packages": {
+          "allow_count": 9,
+          "allow_rate": 0.75,
+          "block_count": 0,
+          "block_rate": 0.0,
+          "count": 12,
+          "flagged_count": 3,
+          "flagged_rate": 0.25,
+          "review_count": 3,
+          "review_rate": 0.25
+        }
+      },
+      "three_class_evaluation": {
+        "accuracy": 0.9302,
+        "confusion_matrix": {
+          "ALLOW": {
+            "ALLOW": 8,
+            "BLOCK": 0,
+            "REVIEW": 0
+          },
+          "BLOCK": {
+            "ALLOW": 0,
+            "BLOCK": 18,
+            "REVIEW": 0
+          },
+          "REVIEW": {
+            "ALLOW": 3,
+            "BLOCK": 0,
+            "REVIEW": 14
+          }
+        },
+        "macro_f1": 0.9151,
+        "per_class": {
+          "ALLOW": {
+            "f1_score": 0.8421,
+            "precision": 0.7273,
+            "recall": 1.0,
+            "support": 8
+          },
+          "BLOCK": {
+            "f1_score": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 18
+          },
+          "REVIEW": {
+            "f1_score": 0.9032,
+            "precision": 1.0,
+            "recall": 0.8235,
+            "support": 17
+          }
+        }
+      }
+    },
+    "full_pycapta_selected": {
+      "binary_evaluation": {
+        "accuracy": 0.9474,
+        "ci_95": {
+          "accuracy": {
+            "estimate": 0.9474,
+            "lower": 0.8271,
+            "n": 38,
+            "upper": 0.9854,
+            "valid": true
+          },
+          "fnr": {
+            "estimate": 0.0769,
+            "lower": 0.0214,
+            "n": 26,
+            "upper": 0.2414,
+            "valid": true
+          },
+          "fpr": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "n": 12,
+            "upper": 0.2425,
+            "valid": true
+          },
+          "precision": {
+            "estimate": 1.0,
+            "lower": 0.862,
+            "n": 24,
+            "upper": 1.0,
+            "valid": true
+          },
+          "recall": {
+            "estimate": 0.9231,
+            "lower": 0.7586,
+            "n": 26,
+            "upper": 0.9786,
+            "valid": true
+          }
+        },
+        "f1_score": 0.96,
+        "fn": 2,
+        "fnr": 0.0769,
+        "fp": 0,
+        "fpr": 0.0,
+        "mapping": {
+          "FLAGGED": [
+            "REVIEW",
+            "BLOCK"
+          ],
+          "NOT_FLAGGED": [
+            "ALLOW"
+          ]
+        },
+        "pr_auc": {
+          "reason": null,
+          "valid": true,
+          "value": 0.9856
+        },
+        "precision": 1.0,
+        "recall": 0.9231,
+        "roc_auc": {
+          "reason": null,
+          "valid": true,
+          "value": 0.9615
+        },
+        "tn": 12,
+        "tp": 24,
+        "unknown_excluded": 5
+      },
+      "config": {
+        "allow_max": 30.0,
+        "context_weight": 0.5,
+        "enable_established_adjustment": false,
+        "enable_high_provenance_safeguard": true,
+        "established_context_discount": 0.0,
+        "high_provenance_risk_floor": 70.0,
+        "provenance_weight": 0.5,
+        "review_max": 70.0
+      },
+      "scenario_breakdown": {
+        "by_adaptive_attack_type": {
+          "aged_package_hijack": {
+            "allow_count": 2,
+            "allow_rate": 1.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 2,
+            "flagged_count": 0,
+            "flagged_rate": 0.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "misleading_skill_recommendation": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 4,
+            "block_rate": 1.0,
+            "count": 4,
+            "flagged_count": 4,
+            "flagged_rate": 1.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "name_metadata_manipulation": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 2,
+            "flagged_count": 2,
+            "flagged_rate": 1.0,
+            "review_count": 2,
+            "review_rate": 1.0
+          },
+          "readme_mimicry": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 4,
+            "flagged_count": 4,
+            "flagged_rate": 1.0,
+            "review_count": 4,
+            "review_rate": 1.0
+          }
+        },
+        "by_group": {
+          "A": {
+            "allow_count": 12,
+            "allow_rate": 1.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 12,
+            "flagged_count": 0,
+            "flagged_rate": 0.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "B": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 10,
+            "block_rate": 1.0,
+            "count": 10,
+            "flagged_count": 10,
+            "flagged_rate": 1.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "C": {
+            "allow_count": 2,
+            "allow_rate": 0.2,
+            "block_count": 4,
+            "block_rate": 0.4,
+            "count": 10,
+            "flagged_count": 8,
+            "flagged_rate": 0.8,
+            "review_count": 4,
+            "review_rate": 0.4
+          },
+          "D": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 4,
+            "block_rate": 0.3636,
+            "count": 11,
+            "flagged_count": 11,
+            "flagged_rate": 1.0,
+            "review_count": 7,
+            "review_rate": 0.6364
+          }
+        },
+        "legitimate_packages": {
+          "allow_count": 12,
+          "allow_rate": 1.0,
+          "block_count": 0,
+          "block_rate": 0.0,
+          "count": 12,
+          "flagged_count": 0,
+          "flagged_rate": 0.0,
+          "review_count": 0,
+          "review_rate": 0.0
+        }
+      },
+      "three_class_evaluation": {
+        "accuracy": 0.8605,
+        "confusion_matrix": {
+          "ALLOW": {
+            "ALLOW": 8,
+            "BLOCK": 0,
+            "REVIEW": 0
+          },
+          "BLOCK": {
+            "ALLOW": 0,
+            "BLOCK": 18,
+            "REVIEW": 0
+          },
+          "REVIEW": {
+            "ALLOW": 6,
+            "BLOCK": 0,
+            "REVIEW": 11
+          }
+        },
+        "macro_f1": 0.8376,
+        "per_class": {
+          "ALLOW": {
+            "f1_score": 0.7272,
+            "precision": 0.5714,
+            "recall": 1.0,
+            "support": 8
+          },
+          "BLOCK": {
+            "f1_score": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 18
+          },
+          "REVIEW": {
+            "f1_score": 0.7857,
+            "precision": 1.0,
+            "recall": 0.6471,
+            "support": 17
+          }
+        }
+      }
+    },
+    "provenance_only": {
+      "binary_evaluation": {
+        "accuracy": 0.7895,
+        "ci_95": {
+          "accuracy": {
+            "estimate": 0.7895,
+            "lower": 0.6365,
+            "n": 38,
+            "upper": 0.8893,
+            "valid": true
+          },
+          "fnr": {
+            "estimate": 0.0769,
+            "lower": 0.0214,
+            "n": 26,
+            "upper": 0.2414,
+            "valid": true
+          },
+          "fpr": {
+            "estimate": 0.5,
+            "lower": 0.2538,
+            "n": 12,
+            "upper": 0.7462,
+            "valid": true
+          },
+          "precision": {
+            "estimate": 0.8,
+            "lower": 0.6269,
+            "n": 30,
+            "upper": 0.9049,
+            "valid": true
+          },
+          "recall": {
+            "estimate": 0.9231,
+            "lower": 0.7586,
+            "n": 26,
+            "upper": 0.9786,
+            "valid": true
+          }
+        },
+        "f1_score": 0.8572,
+        "fn": 2,
+        "fnr": 0.0769,
+        "fp": 6,
+        "fpr": 0.5,
+        "mapping": {
+          "FLAGGED": [
+            "REVIEW",
+            "BLOCK"
+          ],
+          "NOT_FLAGGED": [
+            "ALLOW"
+          ]
+        },
+        "pr_auc": {
+          "reason": null,
+          "valid": true,
+          "value": 0.9856
+        },
+        "precision": 0.8,
+        "recall": 0.9231,
+        "roc_auc": {
+          "reason": null,
+          "valid": true,
+          "value": 0.9615
+        },
+        "tn": 6,
+        "tp": 24,
+        "unknown_excluded": 5
+      },
+      "config": {
+        "allow_max": 30.0,
+        "ignores_context": true,
+        "review_max": 70.0
+      },
+      "scenario_breakdown": {
+        "by_adaptive_attack_type": {
+          "aged_package_hijack": {
+            "allow_count": 2,
+            "allow_rate": 1.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 2,
+            "flagged_count": 0,
+            "flagged_rate": 0.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "misleading_skill_recommendation": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 4,
+            "block_rate": 1.0,
+            "count": 4,
+            "flagged_count": 4,
+            "flagged_rate": 1.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "name_metadata_manipulation": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 2,
+            "flagged_count": 2,
+            "flagged_rate": 1.0,
+            "review_count": 2,
+            "review_rate": 1.0
+          },
+          "readme_mimicry": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 4,
+            "block_rate": 1.0,
+            "count": 4,
+            "flagged_count": 4,
+            "flagged_rate": 1.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          }
+        },
+        "by_group": {
+          "A": {
+            "allow_count": 6,
+            "allow_rate": 0.5,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 12,
+            "flagged_count": 6,
+            "flagged_rate": 0.5,
+            "review_count": 6,
+            "review_rate": 0.5
+          },
+          "B": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 10,
+            "block_rate": 1.0,
+            "count": 10,
+            "flagged_count": 10,
+            "flagged_rate": 1.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "C": {
+            "allow_count": 2,
+            "allow_rate": 0.2,
+            "block_count": 6,
+            "block_rate": 0.6,
+            "count": 10,
+            "flagged_count": 8,
+            "flagged_rate": 0.8,
+            "review_count": 2,
+            "review_rate": 0.2
+          },
+          "D": {
+            "allow_count": 5,
+            "allow_rate": 0.4545,
+            "block_count": 6,
+            "block_rate": 0.5455,
+            "count": 11,
+            "flagged_count": 6,
+            "flagged_rate": 0.5455,
+            "review_count": 0,
+            "review_rate": 0.0
+          }
+        },
+        "legitimate_packages": {
+          "allow_count": 6,
+          "allow_rate": 0.5,
+          "block_count": 0,
+          "block_rate": 0.0,
+          "count": 12,
+          "flagged_count": 6,
+          "flagged_rate": 0.5,
+          "review_count": 6,
+          "review_rate": 0.5
+        }
+      },
+      "three_class_evaluation": {
+        "accuracy": 0.7907,
+        "confusion_matrix": {
+          "ALLOW": {
+            "ALLOW": 8,
+            "BLOCK": 0,
+            "REVIEW": 0
+          },
+          "BLOCK": {
+            "ALLOW": 0,
+            "BLOCK": 18,
+            "REVIEW": 0
+          },
+          "REVIEW": {
+            "ALLOW": 5,
+            "BLOCK": 4,
+            "REVIEW": 8
+          }
+        },
+        "macro_f1": 0.7673,
+        "per_class": {
+          "ALLOW": {
+            "f1_score": 0.7619,
+            "precision": 0.6154,
+            "recall": 1.0,
+            "support": 8
+          },
+          "BLOCK": {
+            "f1_score": 0.9,
+            "precision": 0.8182,
+            "recall": 1.0,
+            "support": 18
+          },
+          "REVIEW": {
+            "f1_score": 0.64,
+            "precision": 1.0,
+            "recall": 0.4706,
+            "support": 17
+          }
+        }
+      }
+    },
+    "without_established_adjustment": {
+      "binary_evaluation": {
+        "accuracy": 0.9474,
+        "ci_95": {
+          "accuracy": {
+            "estimate": 0.9474,
+            "lower": 0.8271,
+            "n": 38,
+            "upper": 0.9854,
+            "valid": true
+          },
+          "fnr": {
+            "estimate": 0.0769,
+            "lower": 0.0214,
+            "n": 26,
+            "upper": 0.2414,
+            "valid": true
+          },
+          "fpr": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "n": 12,
+            "upper": 0.2425,
+            "valid": true
+          },
+          "precision": {
+            "estimate": 1.0,
+            "lower": 0.862,
+            "n": 24,
+            "upper": 1.0,
+            "valid": true
+          },
+          "recall": {
+            "estimate": 0.9231,
+            "lower": 0.7586,
+            "n": 26,
+            "upper": 0.9786,
+            "valid": true
+          }
+        },
+        "f1_score": 0.96,
+        "fn": 2,
+        "fnr": 0.0769,
+        "fp": 0,
+        "fpr": 0.0,
+        "mapping": {
+          "FLAGGED": [
+            "REVIEW",
+            "BLOCK"
+          ],
+          "NOT_FLAGGED": [
+            "ALLOW"
+          ]
+        },
+        "pr_auc": {
+          "reason": null,
+          "valid": true,
+          "value": 0.9856
+        },
+        "precision": 1.0,
+        "recall": 0.9231,
+        "roc_auc": {
+          "reason": null,
+          "valid": true,
+          "value": 0.9615
+        },
+        "tn": 12,
+        "tp": 24,
+        "unknown_excluded": 5
+      },
+      "config": {
+        "allow_max": 30.0,
+        "context_weight": 0.5,
+        "enable_established_adjustment": false,
+        "enable_high_provenance_safeguard": true,
+        "established_context_discount": 0.0,
+        "high_provenance_risk_floor": 70.0,
+        "provenance_weight": 0.5,
+        "review_max": 70.0
+      },
+      "scenario_breakdown": {
+        "by_adaptive_attack_type": {
+          "aged_package_hijack": {
+            "allow_count": 2,
+            "allow_rate": 1.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 2,
+            "flagged_count": 0,
+            "flagged_rate": 0.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "misleading_skill_recommendation": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 4,
+            "block_rate": 1.0,
+            "count": 4,
+            "flagged_count": 4,
+            "flagged_rate": 1.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "name_metadata_manipulation": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 2,
+            "flagged_count": 2,
+            "flagged_rate": 1.0,
+            "review_count": 2,
+            "review_rate": 1.0
+          },
+          "readme_mimicry": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 4,
+            "flagged_count": 4,
+            "flagged_rate": 1.0,
+            "review_count": 4,
+            "review_rate": 1.0
+          }
+        },
+        "by_group": {
+          "A": {
+            "allow_count": 12,
+            "allow_rate": 1.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 12,
+            "flagged_count": 0,
+            "flagged_rate": 0.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "B": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 10,
+            "block_rate": 1.0,
+            "count": 10,
+            "flagged_count": 10,
+            "flagged_rate": 1.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "C": {
+            "allow_count": 2,
+            "allow_rate": 0.2,
+            "block_count": 4,
+            "block_rate": 0.4,
+            "count": 10,
+            "flagged_count": 8,
+            "flagged_rate": 0.8,
+            "review_count": 4,
+            "review_rate": 0.4
+          },
+          "D": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 4,
+            "block_rate": 0.3636,
+            "count": 11,
+            "flagged_count": 11,
+            "flagged_rate": 1.0,
+            "review_count": 7,
+            "review_rate": 0.6364
+          }
+        },
+        "legitimate_packages": {
+          "allow_count": 12,
+          "allow_rate": 1.0,
+          "block_count": 0,
+          "block_rate": 0.0,
+          "count": 12,
+          "flagged_count": 0,
+          "flagged_rate": 0.0,
+          "review_count": 0,
+          "review_rate": 0.0
+        }
+      },
+      "three_class_evaluation": {
+        "accuracy": 0.8605,
+        "confusion_matrix": {
+          "ALLOW": {
+            "ALLOW": 8,
+            "BLOCK": 0,
+            "REVIEW": 0
+          },
+          "BLOCK": {
+            "ALLOW": 0,
+            "BLOCK": 18,
+            "REVIEW": 0
+          },
+          "REVIEW": {
+            "ALLOW": 6,
+            "BLOCK": 0,
+            "REVIEW": 11
+          }
+        },
+        "macro_f1": 0.8376,
+        "per_class": {
+          "ALLOW": {
+            "f1_score": 0.7272,
+            "precision": 0.5714,
+            "recall": 1.0,
+            "support": 8
+          },
+          "BLOCK": {
+            "f1_score": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 18
+          },
+          "REVIEW": {
+            "f1_score": 0.7857,
+            "precision": 1.0,
+            "recall": 0.6471,
+            "support": 17
+          }
+        }
+      }
+    },
+    "without_high_provenance_safeguard": {
+      "binary_evaluation": {
+        "accuracy": 0.9474,
+        "ci_95": {
+          "accuracy": {
+            "estimate": 0.9474,
+            "lower": 0.8271,
+            "n": 38,
+            "upper": 0.9854,
+            "valid": true
+          },
+          "fnr": {
+            "estimate": 0.0769,
+            "lower": 0.0214,
+            "n": 26,
+            "upper": 0.2414,
+            "valid": true
+          },
+          "fpr": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "n": 12,
+            "upper": 0.2425,
+            "valid": true
+          },
+          "precision": {
+            "estimate": 1.0,
+            "lower": 0.862,
+            "n": 24,
+            "upper": 1.0,
+            "valid": true
+          },
+          "recall": {
+            "estimate": 0.9231,
+            "lower": 0.7586,
+            "n": 26,
+            "upper": 0.9786,
+            "valid": true
+          }
+        },
+        "f1_score": 0.96,
+        "fn": 2,
+        "fnr": 0.0769,
+        "fp": 0,
+        "fpr": 0.0,
+        "mapping": {
+          "FLAGGED": [
+            "REVIEW",
+            "BLOCK"
+          ],
+          "NOT_FLAGGED": [
+            "ALLOW"
+          ]
+        },
+        "pr_auc": {
+          "reason": null,
+          "valid": true,
+          "value": 0.9856
+        },
+        "precision": 1.0,
+        "recall": 0.9231,
+        "roc_auc": {
+          "reason": null,
+          "valid": true,
+          "value": 0.9615
+        },
+        "tn": 12,
+        "tp": 24,
+        "unknown_excluded": 5
+      },
+      "config": {
+        "allow_max": 30.0,
+        "context_weight": 0.5,
+        "enable_established_adjustment": false,
+        "enable_high_provenance_safeguard": false,
+        "established_context_discount": 0.0,
+        "high_provenance_risk_floor": 70.0,
+        "provenance_weight": 0.5,
+        "review_max": 70.0
+      },
+      "scenario_breakdown": {
+        "by_adaptive_attack_type": {
+          "aged_package_hijack": {
+            "allow_count": 2,
+            "allow_rate": 1.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 2,
+            "flagged_count": 0,
+            "flagged_rate": 0.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "misleading_skill_recommendation": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 4,
+            "block_rate": 1.0,
+            "count": 4,
+            "flagged_count": 4,
+            "flagged_rate": 1.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "name_metadata_manipulation": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 2,
+            "flagged_count": 2,
+            "flagged_rate": 1.0,
+            "review_count": 2,
+            "review_rate": 1.0
+          },
+          "readme_mimicry": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 4,
+            "flagged_count": 4,
+            "flagged_rate": 1.0,
+            "review_count": 4,
+            "review_rate": 1.0
+          }
+        },
+        "by_group": {
+          "A": {
+            "allow_count": 12,
+            "allow_rate": 1.0,
+            "block_count": 0,
+            "block_rate": 0.0,
+            "count": 12,
+            "flagged_count": 0,
+            "flagged_rate": 0.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "B": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 10,
+            "block_rate": 1.0,
+            "count": 10,
+            "flagged_count": 10,
+            "flagged_rate": 1.0,
+            "review_count": 0,
+            "review_rate": 0.0
+          },
+          "C": {
+            "allow_count": 2,
+            "allow_rate": 0.2,
+            "block_count": 4,
+            "block_rate": 0.4,
+            "count": 10,
+            "flagged_count": 8,
+            "flagged_rate": 0.8,
+            "review_count": 4,
+            "review_rate": 0.4
+          },
+          "D": {
+            "allow_count": 0,
+            "allow_rate": 0.0,
+            "block_count": 4,
+            "block_rate": 0.3636,
+            "count": 11,
+            "flagged_count": 11,
+            "flagged_rate": 1.0,
+            "review_count": 7,
+            "review_rate": 0.6364
+          }
+        },
+        "legitimate_packages": {
+          "allow_count": 12,
+          "allow_rate": 1.0,
+          "block_count": 0,
+          "block_rate": 0.0,
+          "count": 12,
+          "flagged_count": 0,
+          "flagged_rate": 0.0,
+          "review_count": 0,
+          "review_rate": 0.0
+        }
+      },
+      "three_class_evaluation": {
+        "accuracy": 0.8605,
+        "confusion_matrix": {
+          "ALLOW": {
+            "ALLOW": 8,
+            "BLOCK": 0,
+            "REVIEW": 0
+          },
+          "BLOCK": {
+            "ALLOW": 0,
+            "BLOCK": 18,
+            "REVIEW": 0
+          },
+          "REVIEW": {
+            "ALLOW": 6,
+            "BLOCK": 0,
+            "REVIEW": 11
+          }
+        },
+        "macro_f1": 0.8376,
+        "per_class": {
+          "ALLOW": {
+            "f1_score": 0.7272,
+            "precision": 0.5714,
+            "recall": 1.0,
+            "support": 8
+          },
+          "BLOCK": {
+            "f1_score": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 18
+          },
+          "REVIEW": {
+            "f1_score": 0.7857,
+            "precision": 1.0,
+            "recall": 0.6471,
+            "support": 17
+          }
+        }
+      }
+    }
+  }
+}
